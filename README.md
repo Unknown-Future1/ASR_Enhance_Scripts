@@ -1,11 +1,11 @@
 # 🧩 ASR_Enhance_Scripts — AstrBot ASR 增强插件组件包
 
-本仓库是 AstrBot 插件 **`astrbot_plugin_asr_enhance`**（语音增强识别）的**本地模型组件包**。
+本仓库是 AstrBot 插件 **`astrbot_plugin_sensevoice_asr_enhance`**（语音增强识别）的**本地模型组件包**。
 
 插件本体很小（约 0.7 MB），不包含大模型；所有模型文件都放在这个组件包里，
 下载解压后把「模型包目录」指过来即可使用。
 
-- 插件本体：AstrBot 插件市场搜索「ASR Enhance 语音增强识别」（`astrbot_plugin_asr_enhance`）
+- 插件本体：AstrBot 插件市场搜索「Sensevoice 语音转写增强」（`astrbot_plugin_sensevoice_asr_enhance`）
 - 下载方式：见本仓库 **Releases** 中的 `ASR_Enhance_Scripts.zip`（约 369 MB）
 
 > 本仓库的 Git 历史里**不包含**模型二进制（单文件超过 GitHub 100 MB 限制），
@@ -45,7 +45,7 @@
    └─ ffmpeg.exe
    ```
 
-3. 打开 AstrBot → 插件配置 → **ASR Enhance 语音增强识别** → 「本地模型包目录」填这个路径
+3. 打开 AstrBot → 插件配置 → **Sensevoice 语音转写增强** → 「本地模型包目录」填这个路径
 4. 保存并重启 AstrBot
 
 插件会自动在目录内寻找各组件，目录层级不需要完全一致（例如 `ffmpeg.exe`
