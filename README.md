@@ -6,7 +6,7 @@
 下载解压后把「模型包目录」指过来即可使用。
 
 - 插件本体：AstrBot 插件市场搜索「ASR Enhance 语音增强识别」（`astrbot_plugin_asr_enhance`）
-- 下载方式：见本仓库 **Releases** 中的 `ASR_Enhance_Scripts.zip`（约 371 MB）
+- 下载方式：见本仓库 **Releases** 中的 `ASR_Enhance_Scripts.zip`（约 369 MB）
 
 > 本仓库的 Git 历史里**不包含**模型二进制（单文件超过 GitHub 100 MB 限制），
 > 模型统一放在 Release 附件里。
@@ -21,7 +21,6 @@
 | `yamnet/` | 15.4 MB | **YAMNet 声音事件模型**（`yamnet.onnx` + 类别表），识别笑声、掌声、咳嗽、警报等事件并给时间戳 | ✅ 必需（事件标注功能） |
 | `uvr/` | 63.7 MB | **UVR-MDX 人声分离模型**（`UVR-MDX-NET-Voc_FT.onnx`），人声与 BGM 混合时先分离再识别 | ✅ 必需（分离功能） |
 | `ffmpeg.exe` | 61.5 MB | **音频解码**，把 QQ 语音（amr/mp3/m4a…）转成 16k 单声道 wav | ✅ 必需 |
-| `pymss/` | 1.8 MB | 可选的分离后端代码（BS-Roformer 等），**当前插件不使用**，需要 PyTorch/GPU 才能跑，留作后续扩展 | ⬜ 可选 |
 
 ### 插件怎么用这些组件
 
@@ -43,8 +42,7 @@
    ├─ sensevoice\
    ├─ yamnet\
    ├─ uvr\
-   ├─ ffmpeg.exe
-   └─ pymss\        （可选，可以删）
+   └─ ffmpeg.exe
    ```
 
 3. 打开 AstrBot → 插件配置 → **ASR Enhance 语音增强识别** → 「本地模型包目录」填这个路径
@@ -83,6 +81,5 @@
 | YAMNet | [tensorflow/models](https://github.com/tensorflow/models/tree/master/research/audioset/yamnet) | AudioSet 预训练模型（Apache-2.0） |
 | UVR-MDX | [Anjok07/ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui) | UVR-MDX-NET Voc_FT |
 | ffmpeg | [FFmpeg](https://ffmpeg.org/) | LGPL/GPL，按构建方式而定 |
-| pymss | [pymss 项目](https://github.com/pymss-project/pymss) 相关代码 | 仅供研究，未启用 |
 
 > 商业使用请自行确认各模型许可；本仓库不提供任何授权担保。
