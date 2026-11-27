@@ -6,7 +6,7 @@
 下载解压后把「模型包目录」指过来即可使用。
 
 - 插件本体：AstrBot 插件市场搜索「Sensevoice ASR语音转写增强」（`astrbot_plugin_sensevoice_asr_enhance`），或直接访问 [插件仓库](https://github.com/Unknown-Future1/astrbot_plugin_sensevoice_asr_enhance)
-- 下载方式：见本仓库 **Releases** 中的 `ASR_Enhance_Scripts.zip`（约 369 MB）
+- 下载方式：见本仓库 **Releases** 中的 `ASR_Enhance_Scripts.zip`（约 370 MB）
 
 > 本仓库的 Git 历史里**不包含**模型二进制（单文件超过 GitHub 100 MB 限制），
 > 模型统一放在 Release 附件里。
@@ -17,6 +17,7 @@
 
 | 目录 / 文件 | 体积 | 用途 | 是否必需 |
 | --- | --- | --- | --- |
+| `vad/` | 0.6 MB | **VAD 人声检测模型**（`silero_vad.onnx`），判断有没有人声、人声占比 | ✅ 必需 |
 | `sensevoice/` | 228 MB | **SenseVoice-Small 语音识别模型**（int8 ONNX + `tokens.txt`），负责把语音转成文字，支持中/英/日/韩/粤 | ✅ 必需 |
 | `yamnet/` | 15.4 MB | **YAMNet 声音事件模型**（`yamnet.onnx` + 类别表），识别笑声、掌声、咳嗽、警报等事件并给时间戳 | ✅ 必需（事件标注功能） |
 | `uvr/` | 63.7 MB | **UVR-MDX 人声分离模型**（`UVR-MDX-NET-Voc_FT.onnx`），人声与 BGM 混合时先分离再识别 | ✅ 必需（分离功能） |
@@ -39,6 +40,7 @@
 
    ```
    D:\ASR_Enhance_Scripts\
+   ├─ vad\
    ├─ sensevoice\
    ├─ yamnet\
    ├─ uvr\
@@ -57,6 +59,7 @@
 
 | 检查项 | 期望 |
 | --- | --- |
+| `vad\silero_vad.onnx` | ≈ 0.6 MB，存在 |
 | `sensevoice\model.int8.onnx` | ≈ 228 MB，存在 |
 | `sensevoice\tokens.txt` | ≈ 0.3 MB，存在 |
 | `yamnet\yamnet.onnx` | ≈ 15.4 MB，存在 |
