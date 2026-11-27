@@ -1,6 +1,6 @@
 # 🧩 ASR_Enhance_Scripts — AstrBot ASR 增强插件组件包
 
-本仓库是 AstrBot 插件 **`astrbot_plugin_sensevoice_asr_enhance`**（语音增强识别）的**本地模型组件包**。
+本仓库是 AstrBot 插件 **`astrbot_plugin_sensevoice_asr_enhance`**（Sensevoice 语音转写增强）的**本地模型组件包**。
 
 插件本体很小（约 0.7 MB），不包含大模型；所有模型文件都放在这个组件包里，
 下载解压后把「模型包目录」指过来即可使用。
