@@ -1,0 +1,18 @@
+# 模型二进制走 Release，不进 Git
+*.onnx
+*.exe
+*.zip
+*.7z
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# pymss 只在扩展时用，默认不提交（保留目录占位可自行放开）
+pymss/
+
+# 系统/缓存
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
