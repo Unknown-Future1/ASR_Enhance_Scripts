@@ -16,3 +16,9 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+
+# 模型目录整体不入库（只随 Release 发布）
+sensevoice/
+yamnet/
+uvr/
+README.txt
