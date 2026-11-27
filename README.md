@@ -5,7 +5,7 @@
 插件本体很小（约 0.7 MB），不包含大模型；所有模型文件都放在这个组件包里，
 下载解压后把「模型包目录」指过来即可使用。
 
-- 插件仓库：[`Unknown-Future1/astrbot_plugin_asr_enhance`](https://github.com/Unknown-Future1/astrbot_plugin_asr_enhance)
+- 插件本体：AstrBot 插件市场搜索「ASR Enhance 语音增强识别」（`astrbot_plugin_asr_enhance`）
 - 下载方式：见本仓库 **Releases** 中的 `ASR_Enhance_Scripts.zip`（约 371 MB）
 
 > 本仓库的 Git 历史里**不包含**模型二进制（单文件超过 GitHub 100 MB 限制），
