@@ -2,14 +2,18 @@
 
 本仓库是 AstrBot 插件 **`astrbot_plugin_sensevoice_asr_enhance`**（Sensevoice ASR语音转写增强）的**本地模型组件包**。
 
-插件本体很小（约 0.7 MB），不包含大模型；所有模型文件都放在这个组件包里，
+插件本体很小（约 0.41 MB），不包含大模型；所有模型文件都放在这个组件包里，
 下载解压后把「模型包目录」指过来即可使用。
 
 - 插件本体：AstrBot 插件市场搜索「Sensevoice ASR语音转写增强」（`astrbot_plugin_sensevoice_asr_enhance`），或直接访问 [插件仓库](https://github.com/Unknown-Future1/astrbot_plugin_sensevoice_asr_enhance)
-- 下载方式：见本仓库 **Releases** 中的 `ASR_Enhance_Scripts.zip`（约 370 MB）
+- 下载方式：见本仓库 **Releases** 中的 `ASR_Enhance_Scripts.zip`（压缩包 247.5 MB，解压后约 370 MB）
 
 > 本仓库的 Git 历史里**不包含**模型二进制（单文件超过 GitHub 100 MB 限制），
 > 模型统一放在 Release 附件里。
+
+[![下载组件包](https://img.shields.io/badge/下载-ASR_Enhance_Scripts.zip-2ea44f?style=for-the-badge)](https://github.com/Unknown-Future1/ASR_Enhance_Scripts/releases/download/v1.0.0/ASR_Enhance_Scripts.zip)
+
+> 点上面的按钮直接下载；仓库页面里看不到模型文件是正常的。
 
 ---
 
@@ -25,7 +29,7 @@
 
 ### 插件怎么用这些组件
 
-1. **VAD**（人声检测）：插件自带 `silero_vad.onnx`（随插件包，不在本仓库）
+1. **VAD**（人声检测）：本组件包的 `vad/silero_vad.onnx`，判断有没有人声与人声占比
 2. **解码**：`ffmpeg.exe` → 16k wav
 3. **分析**：`yamnet/` 判断音乐/语音占比、提取事件时间线
 4. **判型**：混合音频 → `uvr/` 分离人声
